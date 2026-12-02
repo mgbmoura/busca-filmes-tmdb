@@ -1,6 +1,6 @@
 # Busca Filmes - API TMDB
 
-Aplicação web em React para pesquisar filmes consumindo a API do The Movie Database (TMDB). Permite listar filmes populares, buscar por título com paginação, visualizar detalhes e salvar favoritos no `localStorage`.
+Aplicação web em React desenvolvida como parte de uma atividade proposta pela formação **+praTI**, consumindo a API do The Movie Database (TMDB) para listar filmes populares, buscar por título com paginação, visualizar detalhes e salvar favoritos no `localStorage`.
 
 ## Funcionalidades
 
