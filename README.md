@@ -1,66 +1,62 @@
-# 🎬 Busca Filmes +praTi
+# Busca Filmes - API TMDB
 
-![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-brightgreen)
-![Linguagem](https://img.shields.io/github/languages/top/mgbmoura/atividade-05-consumindo_api_tmdb_com_react?color=blue)
-![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
+Aplicação web em React para pesquisar filmes consumindo a API do The Movie Database (TMDB). Permite listar filmes populares, buscar por título com paginação, visualizar detalhes e salvar favoritos no `localStorage`.
 
-> Projeto da Atividade 05 do curso Dev. Full Stack Jr. (+praTi & Codifica). Aplicação web em React.js consumindo a API do TMDB para buscar filmes dinamicamente, navegar por resultados com paginação, visualizar detalhes completos e gerenciar uma lista de favoritos salva de forma persistente via localStorage.
+## Funcionalidades
 
----
+- Listagem inicial de filmes populares
+- Busca de filmes por título
+- Paginação de resultados
+- Página de detalhes com pôster, nota, data de lançamento, gêneros e sinopse
+- Lista de favoritos persistida no `localStorage`
+- Tratamento de estados de carregamento e erro
 
-## ✨ Funcionalidades Principais
+## Tecnologias
 
--   [x] **Página de Busca:** Campo para pesquisar filmes por título.
--   [x] **Listagem de Resultados:** Exibição dos filmes encontrados em um grid responsivo com pôster, título e ano.
--   [x] **Paginação:** Sistema para navegar entre as múltiplas páginas de resultados.
--   [x] **Página de Detalhes:** Rota dedicada para cada filme, exibindo informações completas como sinopse, avaliação, elenco e gêneros.
--   [x] **Lista de Favoritos:** Sistema para adicionar e remover filmes de uma lista pessoal.
--   [x] **Persistência de Dados:** A lista de favoritos é salva no `localStorage` do navegador, mantendo os dados mesmo após fechar a página.
--   [x] **Tratamento de Erros & Loading:** Indicadores visuais para o usuário durante o carregamento de dados e exibição de mensagens de erro claras.
+- React 18
+- Vite
+- React Router DOM
+- Tailwind CSS
+- API do TMDB
 
-## 🛠️ Tecnologias Utilizadas
+## Como executar localmente
 
-Este projeto foi construído utilizando as seguintes tecnologias:
+### Pré-requisitos
 
-| Tecnologia      | Descrição                                         |
-| --------------- | --------------------------------------------------- |
-| **React.js** | Biblioteca para construção da interface de usuário. |
-| **Vite.js** | Ferramenta de build e servidor de desenvolvimento.  |
-| **Tailwind CSS**| Framework CSS para estilização rápida e moderna.    |
-| **React Router**| Para gerenciamento de rotas na SPA.                 |
-| **API do TMDB** | Fonte de todos os dados sobre os filmes.            |
-| **Git & GitHub**| Para versionamento e hospedagem do código.          |
+- Node.js 18 ou superior
+- Uma chave gratuita da API do [TMDB](https://www.themoviedb.org/settings/api)
 
-## 🚀 Como Executar o Projeto
+### Passo a passo
 
-Para rodar este projeto localmente, siga os passos abaixo:
-
-**1. Pré-requisitos**
-* Ter o [Node.js](https://nodejs.org/en/) (versão 20 LTS recomendada) instalado.
-* Ter o [Git](https://git-scm.com/) instalado.
-
-**2. Clone o Repositório**
 ```bash
-git clone [https://github.com/mgbmoura/atividade-05-consumindo_api_tmdb_com_react.git](https://github.com/mgbmoura/atividade-05-consumindo_api_tmdb_com_react.git)
-cd atividade-05-consumindo_api_tmdb_com_react
-
-3. Instale as Dependências
-
-Bash
-
+git clone https://github.com/mgbmoura/Consumindo-API-TMDB.git
+cd Consumindo-API-TMDB/api-tmdb
 npm install
-4. Crie o Arquivo de Variáveis de Ambiente
-Crie um arquivo chamado .env na raiz do projeto e adicione sua chave da API do TMDB:
+```
 
-VITE_API_KEY="SUA_CHAVE_DA_API_AQUI"
-5. Rode o Projeto
+Crie o arquivo `.env` a partir do `.env.example` e informe sua chave do TMDB:
 
-Bash
+```bash
+cp .env.example .env
+```
 
+Inicie o servidor de desenvolvimento:
+
+```bash
 npm run dev
-O projeto estará disponível em http://localhost:5173 (ou a porta que seu terminal indicar).
+```
 
+A aplicação ficará disponível em `http://localhost:5173`.
 
+## Scripts disponíveis
 
-👨‍💻 Autor
-Desenvolvido por Marcelo Giulian.
+| Comando | Descrição |
+| --- | --- |
+| `npm run dev` | Inicia o servidor de desenvolvimento |
+| `npm run build` | Gera o build de produção |
+| `npm run preview` | Pré-visualiza o build de produção localmente |
+| `npm run lint` | Executa a verificação do ESLint |
+
+## Autor
+
+Marcelo Giulian - [GitHub](https://github.com/mgbmoura) | [LinkedIn](https://www.linkedin.com/in/marcelo-giulian)
