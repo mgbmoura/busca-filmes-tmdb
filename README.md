@@ -2,6 +2,10 @@
 
 Aplicação web em React desenvolvida como parte de uma atividade proposta pela formação **+praTI**, consumindo a API do The Movie Database (TMDB) para listar filmes populares, buscar por título com paginação, visualizar detalhes e salvar favoritos no `localStorage`.
 
+## Demonstração
+
+- **Aplicação:** https://busca-filmes-tmdb.vercel.app
+
 ## Funcionalidades
 
 - Listagem inicial de filmes populares
