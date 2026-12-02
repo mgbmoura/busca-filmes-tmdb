@@ -29,8 +29,8 @@ Aplicação web em React para pesquisar filmes consumindo a API do The Movie Dat
 ### Passo a passo
 
 ```bash
-git clone https://github.com/mgbmoura/Consumindo-API-TMDB.git
-cd Consumindo-API-TMDB/api-tmdb
+git clone https://github.com/mgbmoura/busca-filmes-tmdb.git
+cd busca-filmes-tmdb/api-tmdb
 npm install
 ```
 
